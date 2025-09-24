@@ -1,0 +1,7 @@
+{
+"todos": [
+    { "id": 1, "task": "Learn HTML & CSS", "completed": false },
+    { "id": 2, "task": "Practice JavaScript loops", "completed": true },
+    { "id": 3, "task": "Build a To-Do App", "completed": false }
+  ]
+}
